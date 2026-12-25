@@ -1,7 +1,9 @@
-site of https://tool.yeh.sh
-====
+# tool.yeh.sh
 
-yeh's tool
+Static site for <https://tool.yeh.sh>, deployed directly to GitHub Pages.
+
+- `/` and `404.html` redirect to <https://yeh.sh/>.
+- Legacy static pages remain under `excel/`, `chrome/`, and `test/`.
 
 ## License
 

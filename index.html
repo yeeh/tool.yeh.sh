@@ -1,22 +1,36 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0a" media="(prefers-color-scheme: dark)">
+<meta http-equiv="refresh" content="0; url=https://yeh.sh/">
+<link rel="canonical" href="https://yeh.sh/">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+<title>Redirecting to yeh.sh</title>
 <style>
-html,body,div,h1,h2,p,a{margin:0;padding:0;border:0;font-size:100%;vertical-align:baseline;}
-body{font:12px/1.5 tahoma,arial; color: #333; }
-div{position:absolute; top:30%; right:26%; padding-bottom:10%; text-align:right;}
-h1{font-size:18px;}
-p{margin-top:20px;}
-a{color: #333;text-decoration: none;margin-left:16px;font-weight: bold;-webkit-transition: color .2s linear;-moz-transition: color .2s linear;-ms-transition: color .2s linear;-o-transition: color .2s linear;transition: color .2s linear;}
-p:nth-child(2) a, a:hover{color: #999;}
-@media screen and (max-device-width:760px), media and (max-device-height:480px){
-    div{top:24%; right:20%;}
+:root { color-scheme: light dark; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #fbfbfa;
+  color: #666;
+  font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }
-@media screen and (min-device-width:1280px), media and (min-device-height:900px){
-    div{top:36%; right:32%;}
+a { color: #111; }
+@media (prefers-color-scheme: dark) {
+  body { background: #0b0b0a; color: #a6a6a0; }
+  a { color: #eeeeea; }
 }
 </style>
-<div>
-<h1>{{ site.name }}</h1>
-<p><a href="https://www.yeh.sh/" rel="me">Yeh</a></p>
-</div>
+<script>location.replace("https://yeh.sh/");</script>
+</head>
+<body>
+<p>Redirecting to <a href="https://yeh.sh/">yeh.sh</a>…</p>
+</body>
+</html>
